@@ -21,13 +21,6 @@ hablando con un asistente.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/danieldiaz06/rustify"><b>🎵 Rustify</b></a><br>
-Cliente nativo de Spotify para Windows en Rust (egui + WebView2): mixes diarios creados en local,
-podcasts, Spotify Connect, panel «Reproduciendo», ordenar listas y fijar en la biblioteca. 10 MB,
-sin Electron.<br><br>
-<a href="https://github.com/danieldiaz06/rustify"><img src="https://raw.githubusercontent.com/danieldiaz06/rustify/main/docs/screenshots/home.png"></a>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/danieldiaz06/mis-apps"><b>📅 Mis apps: Calendario, Recordatorios y Notas</b></a><br>
 Tres apps separadas, como las de Apple, para Windows e iPhone desde un solo código en Flutter:
 cada una con su icono y su widget, funcionan sin conexión, sincronizan con Supabase (Row Level
@@ -35,8 +28,6 @@ Security), se compilan en GitHub Actions y tienen un <b>servidor MCP</b> para qu
 las usen.<br><br>
 <a href="https://github.com/danieldiaz06/mis-apps"><img src="https://raw.githubusercontent.com/danieldiaz06/mis-apps/main/docs/screenshots/iphone.png"></a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/danieldiaz06/tema-windows"><b>🪟 Tema Windows</b></a><br>
 Apps con estilo macOS para Windows en C#/WPF: un Dock que sustituye a la barra de tareas, un reloj
@@ -44,6 +35,8 @@ dentro del fondo de pantalla, una biblioteca de juegos y un gestor de archivos. 
 cada una, sin administrador y sin telemetría.<br><br>
 <a href="https://github.com/danieldiaz06/tema-windows"><img src="https://raw.githubusercontent.com/danieldiaz06/tema-windows/main/docs/screenshots/desktop.png"></a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/danieldiaz06/finder"><b>📁 Finder</b></a><br>
 Mi fork del gestor de archivos en Rust <a href="https://github.com/gelenmedya/rustyfiles">rustyfiles</a>:
@@ -51,15 +44,15 @@ nombre e icono propios, colores de carpeta, sin Dock y sin autoactualización. C
 marcados para que traer las novedades del original siga siendo fácil.<br><br>
 <a href="https://github.com/danieldiaz06/finder"><img src="https://raw.githubusercontent.com/danieldiaz06/finder/main/docs/finder/main.png"></a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/danieldiaz06/listpack"><b>⛰️ ListPack</b></a><br>
 Listas de material de montaña por peso: una PWA instalable con sincronización en Supabase,
 funciona sin conexión y no lleva rastreadores. En línea en
 <a href="https://listpack.vercel.app">listpack.vercel.app</a>.
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <b>🧠 Cómo uso la IA en el día a día</b><br>
 Claude Code para construir y mantener estos proyectos; conectores MCP a mis propias apps de
 agenda; un medidor de uso de Claude en mi Dock; y una bóveda de Obsidian como segundo cerebro
