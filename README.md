@@ -1,8 +1,7 @@
 ## Hola, soy Daniel 👋
 
 Estudio **Administración de Sistemas Informáticos en Red (ASIR)** en Madrid y me hago las
-herramientas que uso cada día: apps de escritorio para Windows, tres apps de agenda para Windows e
-iPhone y pequeñas web apps. Las construyo **programando en pareja con IA**: yo decido qué hacer y
+herramientas que uso cada día: una familia de apps propias para Windows e iPhone y pequeñas web apps. Las construyo **programando en pareja con IA**: yo decido qué hacer y
 cómo debe comportarse, lo pruebo en mis equipos y Claude Code escribe la mayor parte del código.
 Después las conecto a la IA con MCP, para manejar mi calendario, mis recordatorios o mis notas
 hablando con un asistente.
@@ -16,43 +15,39 @@ hablando con un asistente.
 
 ---
 
-### Proyectos
+### Mis apps
+
+Una familia de apps propias con el mismo estilo e iconos, pero cada una independiente y con su
+propio repositorio. Calendario, Recordatorios y Notas comparten cuenta y datos a través de su
+[servidor](https://github.com/danieldiaz06/servidor) (Supabase con Row Level Security y un
+**conector MCP** para que Claude u otra IA las use).
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/danieldiaz06/mis-apps"><b>📅 Mis apps: Calendario, Recordatorios y Notas</b></a><br>
-Tres apps separadas, como las de Apple, para Windows e iPhone desde un solo código en Flutter:
-cada una con su icono y su widget, funcionan sin conexión, sincronizan con Supabase (Row Level
-Security), se compilan en GitHub Actions y tienen un <b>servidor MCP</b> para que Claude o ChatGPT
-las usen.<br><br>
-<a href="https://github.com/danieldiaz06/mis-apps"><img src="https://raw.githubusercontent.com/danieldiaz06/mis-apps/main/docs/screenshots/iphone.png"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/danieldiaz06/tema-windows"><b>🪟 Tema Windows</b></a><br>
-Apps con estilo macOS para Windows en C#/WPF: un Dock que sustituye a la barra de tareas, un reloj
-dentro del fondo de pantalla, una biblioteca de juegos y un gestor de archivos. Menos de 400 KB
-cada una, sin administrador y sin telemetría.<br><br>
-<a href="https://github.com/danieldiaz06/tema-windows"><img src="https://raw.githubusercontent.com/danieldiaz06/tema-windows/main/docs/screenshots/desktop.png"></a>
-</td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72"><br><b>Calendario</b></a><br><sub>Eventos y calendarios, iPhone y Windows</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72"><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72"><br><b>Notas</b></a><br><sub>Notas con carpetas e imágenes</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/musica"><img src="https://raw.githubusercontent.com/danieldiaz06/musica/main/assets/icon.png" width="72"><br><b>Música</b></a><br><sub>Cliente ligero de Spotify, en Rust</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/danieldiaz06/finder"><b>📁 Finder</b></a><br>
-Mi fork del gestor de archivos en Rust <a href="https://github.com/gelenmedya/rustyfiles">rustyfiles</a>:
-nombre e icono propios, colores de carpeta, sin Dock y sin autoactualización. Cambios mínimos y
-marcados para que traer las novedades del original siga siendo fácil.<br><br>
-<a href="https://github.com/danieldiaz06/finder"><img src="https://raw.githubusercontent.com/danieldiaz06/finder/main/docs/finder/main.png"></a>
-</td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/archivos"><img src="https://raw.githubusercontent.com/danieldiaz06/archivos/main/docs/archivos/icon.png" width="72"><br><b>Archivos</b></a><br><sub>Gestor de archivos, versión propia de rustyfiles</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/dock"><img src="https://raw.githubusercontent.com/danieldiaz06/dock/main/assets/icono.png" width="72"><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/reloj/main/assets/icono.png" width="72"><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/juegos"><img src="https://raw.githubusercontent.com/danieldiaz06/juegos/main/assets/icono.png" width="72"><br><b>Juegos</b></a><br><sub>Todos los juegos del PC en una biblioteca</sub></td>
+</tr>
+</table>
+
+### Otros proyectos
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/danieldiaz06/listpack"><b>⛰️ ListPack</b></a><br>
 Listas de material de montaña por peso: una PWA instalable con sincronización en Supabase,
 funciona sin conexión y no lleva rastreadores. En línea en
 <a href="https://listpack.vercel.app">listpack.vercel.app</a>.
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <b>🧠 Cómo uso la IA en el día a día</b><br>
 Claude Code para construir y mantener estos proyectos; conectores MCP a mis propias apps de
 agenda; un medidor de uso de Claude en mi Dock; y una bóveda de Obsidian como segundo cerebro
@@ -79,8 +74,7 @@ para el ciclo de ASIR.
 <summary><b>🇬🇧 In English</b></summary>
 
 I'm studying **systems administration (ASIR)** in Madrid, and I build the tools I use every day:
-desktop apps for Windows, three agenda apps (Calendar, Reminders and Notes) for Windows and
-iPhone, and small web apps. I build them with **AI pair programming**: I decide what to make and
+a family of my own apps for Windows and iPhone (calendar, reminders, notes, music, files, a Dock, a clock and a game library), and small web apps. I build them with **AI pair programming**: I decide what to make and
 how it should behave, test it on my own machines, and let Claude Code write most of the code. Then
 I connect them back to AI with MCP, so I can manage my calendar, reminders or notes by talking to
 an assistant.
