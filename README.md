@@ -8,7 +8,7 @@ hablando con un asistente.
 
 **Lo que tienen en común mis proyectos**
 
-- ⚡ **Ligeros y rápidos**: código nativo (Rust, C#/WPF, Flutter), ejecutables de KB o de pocos MB.
+- ⚡ **Ligeros y rápidos**: código nativo (C#/WPF, Flutter), ejecutables de KB o de pocos MB.
 - 🔒 **Privados por defecto**: sin telemetría, sin analíticas, sin rastreadores. Los datos se quedan en mis dispositivos o en mi propio proyecto de Supabase.
 - 🛡️ **Seguros de instalar**: se instalan solo para tu usuario, sin permisos de administrador, y se desinstalan limpios.
 - 🤖 **IA en el proceso**: hechos con Claude Code y utilizables *desde* la IA con conectores MCP.
@@ -24,16 +24,14 @@ propio repositorio. Calendario, Recordatorios y Notas comparten cuenta y datos a
 
 <table>
 <tr>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72"><br><b>Calendario</b></a><br><sub>Eventos y calendarios, iPhone y Windows</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72"><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72"><br><b>Notas</b></a><br><sub>Notas con carpetas e imágenes</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/musica"><img src="https://raw.githubusercontent.com/danieldiaz06/musica/main/assets/icon.png" width="72"><br><b>Música</b></a><br><sub>Cliente ligero de Spotify, en Rust</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72"><br><b>Calendario</b></a><br><sub>Eventos y calendarios, iPhone y Windows</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72"><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72"><br><b>Notas</b></a><br><sub>Notas con carpetas e imágenes</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/archivos"><img src="https://raw.githubusercontent.com/danieldiaz06/archivos/main/docs/archivos/icon.png" width="72"><br><b>Archivos</b></a><br><sub>Gestor de archivos, versión propia de rustyfiles</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/dock"><img src="https://raw.githubusercontent.com/danieldiaz06/dock/main/assets/icono.png" width="72"><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/reloj/main/assets/icono.png" width="72"><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/juegos"><img src="https://raw.githubusercontent.com/danieldiaz06/juegos/main/assets/icono.png" width="72"><br><b>Juegos</b></a><br><sub>Todos los juegos del PC en una biblioteca</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/dock"><img src="https://raw.githubusercontent.com/danieldiaz06/dock/main/assets/icono.png" width="72"><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/reloj/main/assets/icono.png" width="72"><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/juegos"><img src="https://raw.githubusercontent.com/danieldiaz06/juegos/main/assets/icono.png" width="72"><br><b>Juegos</b></a><br><sub>Todos los juegos del PC en una biblioteca</sub></td>
 </tr>
 </table>
 
@@ -58,7 +56,6 @@ para el ciclo de ASIR.
 
 ### Herramientas
 
-![Rust](https://img.shields.io/badge/Rust-b7410e?logo=rust&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512bd4?logo=dotnet&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569b?logo=flutter&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black)
