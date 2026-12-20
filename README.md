@@ -48,6 +48,13 @@ Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemet
 instalable (PWA) que funciona sin conexión, sincroniza con Supabase y no lleva rastreadores.
 Disponible en [listpack.vercel.app](https://listpack.vercel.app).
 
+### 🏋️ Web · Gimnasio
+
+[**GymNotes**](https://github.com/danieldiaz06/gymnotes): registro de gimnasio minimalista. Creas tus rutinas
+y ejercicios, y cada entreno se guía en una sola pantalla: series rellenas con la última sesión, récords,
+descanso automático y gráficas de progreso. PWA que funciona sin conexión y sincroniza con mi servidor.
+Disponible en [gymnotes-xi.vercel.app](https://gymnotes-xi.vercel.app).
+
 ---
 
 ### 🤖 Cómo trabajo con IA
@@ -96,6 +103,7 @@ helps me understand what's underneath.
 - **Personalización**: native, lightweight Windows apps (a macOS-style Dock and a wallpaper clock)
   with no admin rights and no telemetry.
 - **ListPack**: an installable, offline-first web app (PWA) for mountain gear lists by weight, live at [listpack.vercel.app](https://listpack.vercel.app).
+- **GymNotes**: a minimalist, offline-first gym log (PWA) with guided workouts, personal records and progress charts, synced through the same backend, live at [gymnotes-xi.vercel.app](https://gymnotes-xi.vercel.app).
 
 Curious and a problem solver, I'm looking for an innovative team where I can contribute and keep learning.
 Find me on [LinkedIn](https://www.linkedin.com/in/daniel-diaz-escribano) or on [my website](https://danieldiazescribano.vercel.app).
