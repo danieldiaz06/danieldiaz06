@@ -10,6 +10,7 @@ y cómo se despliega todo.
 Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir aprendiendo.
 
 <p>
+  <a href="https://danieldiazescribano.vercel.app"><img src="https://img.shields.io/badge/Mi%20web-danieldiazescribano.vercel.app-6A69AE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mi web"></a>
   <a href="https://www.linkedin.com/in/daniel-diaz-escribano"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20D%C3%ADaz%20Escribano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -98,6 +99,6 @@ helps me understand what's underneath.
 - **ListPack**: an installable, offline-first web app (PWA) for mountain gear lists by weight, live at [listpack.vercel.app](https://listpack.vercel.app).
 
 Curious and a problem solver, I'm looking for an innovative team where I can contribute and keep learning.
-Find me on [LinkedIn](https://www.linkedin.com/in/daniel-diaz-escribano).
+Find me on [LinkedIn](https://www.linkedin.com/in/daniel-diaz-escribano) or on [my website](https://danieldiazescribano.vercel.app).
 
 </details>
