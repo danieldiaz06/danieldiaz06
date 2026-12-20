@@ -11,7 +11,6 @@ Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir ap
 
 <p>
   <a href="https://danieldiazescribano.vercel.app"><img src="https://img.shields.io/badge/Mi%20web-danieldiazescribano.vercel.app-6A69AE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mi web"></a>
-  <a href="https://www.linkedin.com/in/daniel-diaz-escribano"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20D%C3%ADaz%20Escribano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
