@@ -9,6 +9,10 @@ y cómo se despliega todo.
 
 Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir aprendiendo.
 
+<p>
+  <a href="https://www.linkedin.com/in/daniel-diaz-escribano"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20D%C3%ADaz%20Escribano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 ---
 
 ### 🗂️ Productividad · iPhone y Windows
@@ -87,5 +91,6 @@ helps me understand what's underneath.
   with no admin rights and no telemetry.
 
 Curious and a problem solver, I'm looking for an innovative team where I can contribute and keep learning.
+Find me on [LinkedIn](https://www.linkedin.com/in/daniel-diaz-escribano).
 
 </details>
