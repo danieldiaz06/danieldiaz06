@@ -1,83 +1,91 @@
-## Hola, soy Daniel 👋
+## ¡Buenas! Soy Dani 👋
 
-Estudio **Administración de Sistemas Informáticos en Red (ASIR)** en Madrid y me hago las
-herramientas que uso cada día: una familia de apps propias para Windows e iPhone y pequeñas web apps. Las construyo **programando en pareja con IA**: yo decido qué hacer y
-cómo debe comportarse, lo pruebo en mis equipos y Claude Code escribe la mayor parte del código.
-Después las conecto a la IA con MCP, para manejar mi calendario, mis recordatorios o mis notas
-hablando con un asistente.
+**Técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid.
 
-**Lo que tienen en común mis proyectos**
+Uso la IA a diario para ser más productivo y eficiente: automatizo tareas, mejoro scripts y creo
+proyectos personales que solucionan problemas reales de mi día a día. Los tienes aquí abajo. Mi
+base de sistemas me ayuda a entender lo que hay debajo: redes, servidores, permisos, bases de datos
+y cómo se despliega todo.
 
-- ⚡ **Ligeros y rápidos**: código nativo (C#/WPF, Flutter), ejecutables de KB o de pocos MB.
-- 🔒 **Privados por defecto**: sin telemetría, sin analíticas, sin rastreadores. Los datos se quedan en mis dispositivos o en mi propio proyecto de Supabase.
-- 🛡️ **Seguros de instalar**: se instalan solo para tu usuario, sin permisos de administrador, y se desinstalan limpios.
-- 🤖 **IA en el proceso**: hechos con Claude Code y utilizables *desde* la IA con conectores MCP.
+Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir aprendiendo.
 
 ---
 
-### Mis apps
+### 🗂️ Productividad · iPhone y Windows
 
-Una familia de apps propias con el mismo estilo e iconos, pero cada una independiente y con su
-propio repositorio. Calendario, Recordatorios y Notas comparten cuenta y datos a través de su
-[servidor](https://github.com/danieldiaz06/servidor) (Supabase con Row Level Security y un
-**conector MCP** para que Claude u otra IA las use).
-
-<table>
-<tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72"><br><b>Calendario</b></a><br><sub>Eventos y calendarios, iPhone y Windows</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72"><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72"><br><b>Notas</b></a><br><sub>Notas con carpetas e imágenes</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/dock"><img src="https://raw.githubusercontent.com/danieldiaz06/dock/main/assets/icono.png" width="72"><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/reloj/main/assets/icono.png" width="72"><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/danieldiaz06/juegos"><img src="https://raw.githubusercontent.com/danieldiaz06/juegos/main/assets/icono.png" width="72"><br><b>Juegos</b></a><br><sub>Todos los juegos del PC en una biblioteca</sub></td>
-</tr>
-</table>
-
-### Otros proyectos
+Tres apps independientes que comparten cuenta y datos a través de su propio servidor. Funcionan sin
+conexión, sincronizan con Supabase y se pueden manejar **hablando con una IA** gracias a un
+conector MCP.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/danieldiaz06/listpack"><b>⛰️ ListPack</b></a><br>
-Listas de material de montaña por peso: una PWA instalable con sincronización en Supabase,
-funciona sin conexión y no lleva rastreadores. En línea en
-<a href="https://listpack.vercel.app">listpack.vercel.app</a>.
-</td>
-<td width="50%" valign="top">
-<b>🧠 Cómo uso la IA en el día a día</b><br>
-Claude Code para construir y mantener estos proyectos; conectores MCP a mis propias apps de
-agenda; un medidor de uso de Claude en mi Dock; y una bóveda de Obsidian como segundo cerebro
-para el ciclo de ASIR.
-</td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72" alt=""><br><b>Calendario</b></a><br><sub>Eventos y calendarios</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72" alt=""><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72" alt=""><br><b>Notas</b></a><br><sub>Carpetas, formato e imágenes</sub></td>
+<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/servidor"><b>🗄️<br>Servidor</b></a><br><sub>PostgreSQL con RLS, Edge Functions y conector MCP</sub></td>
 </tr>
 </table>
 
-### Herramientas
+### 🎨 Personalización · Windows
 
-![C#](https://img.shields.io/badge/C%23-512bd4?logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569b?logo=flutter&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ecf8e?logo=supabase&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?logo=powershell&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?logo=githubactions&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-d97757?logo=anthropic&logoColor=white)
+[**personalizacion**](https://github.com/danieldiaz06/personalizacion): apps nativas para dejar Windows a mi gusto.
+Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemetría.
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Dock/assets/icono.png" width="72" alt=""><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas, al estilo de macOS</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Reloj/assets/icono.png" width="72" alt=""><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
+</tr>
+</table>
+
+---
+
+### 🤖 Cómo trabajo con IA
+
+- **Construyo con Claude Code**: yo decido qué hacer y cómo debe comportarse, lo pruebo en mis
+  equipos y reviso lo que se escribe.
+- **Conecto mis apps a la IA** con MCP: puedo crear eventos, recordatorios o notas pidiéndoselo a un asistente.
+- **Automatizo**: compilación y publicación con GitHub Actions, scripts de PowerShell y Bash para tareas repetitivas.
+- **Segundo cerebro** en Obsidian para el ciclo de ASIR, organizado y enlazado con ayuda de la IA.
+
+### 🛠️ Lo que uso
+
+**Sistemas y redes**&nbsp;
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Desarrollo**&nbsp;
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**IA**&nbsp;
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
 ---
 
 <details>
 <summary><b>🇬🇧 In English</b></summary>
+<br>
 
-I'm studying **systems administration (ASIR)** in Madrid, and I build the tools I use every day:
-a family of my own apps for Windows and iPhone (calendar, reminders, notes, music, files, a Dock, a clock and a game library), and small web apps. I build them with **AI pair programming**: I decide what to make and
-how it should behave, test it on my own machines, and let Claude Code write most of the code. Then
-I connect them back to AI with MCP, so I can manage my calendar, reminders or notes by talking to
-an assistant.
+I'm Dani, an IT systems technician (SMR) in my second year of **Network Systems Administration
+(ASIR)** in Madrid. I use AI every day to work faster and better: I automate tasks, improve scripts
+and build personal projects that solve real problems in my day-to-day life. My systems background
+helps me understand what's underneath.
 
-What they have in common: **light and fast** (native code, executables measured in KB or a few
-MB), **private by default** (no telemetry, no analytics), **safe to install** (no administrator
-rights) and **AI in the loop**. Each project has its README in English and Spanish.
+- **Productivity apps** for iPhone and Windows (Calendario, Recordatorios, Notas) built in Flutter,
+  offline-first, synced through my own Supabase backend with Row Level Security, and usable from an
+  AI assistant through an MCP connector.
+- **Personalización**: native, lightweight Windows apps (a macOS-style Dock and a wallpaper clock)
+  with no admin rights and no telemetry.
+
+Curious and a problem solver, I'm looking for an innovative team where I can contribute and keep learning.
 
 </details>
