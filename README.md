@@ -42,6 +42,12 @@ Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemet
 </tr>
 </table>
 
+### ⛰️ Web · Montaña
+
+[**ListPack**](https://github.com/danieldiaz06/listpack): listas de material de montaña por peso. Es una web app
+instalable (PWA) que funciona sin conexión, sincroniza con Supabase y no lleva rastreadores.
+Disponible en [listpack.vercel.app](https://listpack.vercel.app).
+
 ---
 
 ### 🤖 Cómo trabajo con IA
@@ -89,6 +95,7 @@ helps me understand what's underneath.
   AI assistant through an MCP connector.
 - **Personalización**: native, lightweight Windows apps (a macOS-style Dock and a wallpaper clock)
   with no admin rights and no telemetry.
+- **ListPack**: an installable, offline-first web app (PWA) for mountain gear lists by weight, live at [listpack.vercel.app](https://listpack.vercel.app).
 
 Curious and a problem solver, I'm looking for an innovative team where I can contribute and keep learning.
 Find me on [LinkedIn](https://www.linkedin.com/in/daniel-diaz-escribano).
