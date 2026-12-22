@@ -42,6 +42,12 @@ Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemet
 </tr>
 </table>
 
+### 🌡️ Utilidad · Windows
+
+[**Modo térmico**](https://github.com/danieldiaz06/modo-termico): cambia el modo de los ventiladores de mi Lenovo LOQ
+con Ctrl+Alt+Q desde cualquier teclado, porque Fn+Q solo funciona en el del portátil. Un ejecutable en C# de pocos KB
+que habla con el equipo por WMI y muestra un icono con el modo nuevo.
+
 ### ⛰️ Web · Montaña
 
 [**ListPack**](https://github.com/danieldiaz06/listpack): listas de material de montaña por peso. Es una web app
@@ -102,6 +108,7 @@ helps me understand what's underneath.
   AI assistant through an MCP connector.
 - **Personalización**: native, lightweight Windows apps (a macOS-style Dock and a wallpaper clock)
   with no admin rights and no telemetry.
+- **Modo térmico**: a tiny C# utility that switches my Lenovo LOQ's thermal mode with a shortcut from any keyboard, through WMI.
 - **ListPack**: an installable, offline-first web app (PWA) for mountain gear lists by weight, live at [listpack.vercel.app](https://listpack.vercel.app).
 - **GymNotes**: a minimalist, offline-first gym log (PWA) with guided workouts, personal records and progress charts, synced through the same backend, live at [gymnotes-xi.vercel.app](https://gymnotes-xi.vercel.app).
 
