@@ -7,9 +7,7 @@
 
 <p align="center"><a href="https://github.com/danieldiaz06/calendario"><img src="img/dock-calendario.svg" width="11%" alt="Calendario"></a><a href="https://github.com/danieldiaz06/recordatorios"><img src="img/dock-recordatorios.svg" width="11%" alt="Recordatorios"></a><a href="https://github.com/danieldiaz06/notas"><img src="img/dock-notas.svg" width="11%" alt="Notas"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="img/dock-dock.svg" width="11%" alt="Dock"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="img/dock-reloj.svg" width="11%" alt="Reloj"></a><a href="https://listpack.vercel.app"><img src="img/dock-listpack.svg" width="11%" alt="ListPack"></a><a href="https://gymnotes-xi.vercel.app"><img src="img/dock-gymnotes.svg" width="11%" alt="GymNotes"></a><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="11%" alt="Modo térmico"></a></p>
 
-¡Buenas! Soy Dani, **técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid. Los iconos de arriba son apps que he hecho para mí y que uso a diario: pulsa cualquiera para verla. Mi base de sistemas me ayuda a entender lo que hay debajo: redes, servidores, permisos y bases de datos.
-
-Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir aprendiendo.
+¡Buenas! Soy Dani, **técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid. Los iconos de arriba son apps que he hecho para mí y que uso a diario: pulsa cualquiera para verla.
 
 <p>
   <a href="https://danieldiazescribano.vercel.app"><img src="img/boton-web.svg" height="42" alt="Ver mi web"></a>&nbsp;
