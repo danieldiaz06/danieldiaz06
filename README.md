@@ -37,7 +37,7 @@ Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemet
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Dock/assets/icono.png" width="72" alt=""><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas, al estilo de macOS</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Dock/assets/icono.png" width="72" alt=""><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas y al menú Inicio, al estilo de macOS</sub></td>
 <td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Reloj/assets/icono.png" width="72" alt=""><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
 </tr>
 </table>
