@@ -1,101 +1,71 @@
-## ¡Buenas! Soy Dani 👋
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="img/cabecera-movil.svg">
+  <img src="img/cabecera.svg" width="100%" alt="Daniel Díaz. Automatizo tareas y creo herramientas que resuelven problemas reales, con la IA como compañera de trabajo.">
+</picture>
+</p>
 
-**Técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid.
+<p align="center"><a href="https://github.com/danieldiaz06/calendario"><img src="img/dock-calendario.svg" width="11%" alt="Calendario"></a><a href="https://github.com/danieldiaz06/recordatorios"><img src="img/dock-recordatorios.svg" width="11%" alt="Recordatorios"></a><a href="https://github.com/danieldiaz06/notas"><img src="img/dock-notas.svg" width="11%" alt="Notas"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="img/dock-dock.svg" width="11%" alt="Dock"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="img/dock-reloj.svg" width="11%" alt="Reloj"></a><a href="https://listpack.vercel.app"><img src="img/dock-listpack.svg" width="11%" alt="ListPack"></a><a href="https://gymnotes-xi.vercel.app"><img src="img/dock-gymnotes.svg" width="11%" alt="GymNotes"></a><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="11%" alt="Modo térmico"></a></p>
 
-Uso la IA a diario para ser más productivo y eficiente: automatizo tareas, mejoro scripts y creo
-proyectos personales que solucionan problemas reales de mi día a día. Los tienes aquí abajo. Mi
-base de sistemas me ayuda a entender lo que hay debajo: redes, servidores, permisos, bases de datos
-y cómo se despliega todo.
+¡Buenas! Soy Dani, **técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid. Los iconos de arriba son apps que he hecho para mí y que uso a diario: pulsa cualquiera para verla. Mi base de sistemas me ayuda a entender lo que hay debajo: redes, servidores, permisos y bases de datos.
 
 Soy inquieto y resolutivo, y busco un equipo innovador donde aportar y seguir aprendiendo.
 
 <p>
-  <a href="https://danieldiazescribano.vercel.app"><img src="https://img.shields.io/badge/Mi%20web-danieldiazescribano.vercel.app-6A69AE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mi web"></a>
+  <a href="https://danieldiazescribano.vercel.app"><img src="img/boton-web.svg" height="42" alt="Ver mi web"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/daniel-diaz-escribano"><img src="img/boton-linkedin.svg" height="42" alt="Hablamos en LinkedIn"></a>
 </p>
 
----
+## Calendario, Recordatorios y Notas
 
-### 🗂️ Productividad · iPhone y Windows
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="img/ia-movil.svg">
+  <img src="img/ia.svg" width="100%" alt="Demostración: pido «Ponme gimnasio el jueves a las 18:00» y «recuérdame comprar pan», y aparecen en Calendario y Recordatorios.">
+</picture>
+</p>
 
-Tres apps independientes que comparten cuenta y datos a través de su propio servidor. Funcionan sin
-conexión, sincronizan con Supabase y se pueden manejar **hablando con una IA** gracias a un
-conector MCP.
+[**Calendario**](https://github.com/danieldiaz06/calendario), [**Recordatorios**](https://github.com/danieldiaz06/recordatorios) y [**Notas**](https://github.com/danieldiaz06/notas) son tres apps para iPhone y Windows que comparten cuenta y datos. Funcionan sin conexión y se sincronizan con [**mi propio servidor**](https://github.com/danieldiaz06/servidor): PostgreSQL con seguridad a nivel de fila, Edge Functions y el conector MCP que las une con la IA.
 
-<table>
-<tr>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/calendario"><img src="https://raw.githubusercontent.com/danieldiaz06/calendario/main/apps/calendario/assets/icono_windows.png" width="72" alt=""><br><b>Calendario</b></a><br><sub>Eventos y calendarios</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/recordatorios"><img src="https://raw.githubusercontent.com/danieldiaz06/recordatorios/main/apps/recordatorios/assets/icono_windows.png" width="72" alt=""><br><b>Recordatorios</b></a><br><sub>Tareas, listas y avisos</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/notas"><img src="https://raw.githubusercontent.com/danieldiaz06/notas/main/apps/notas/assets/icono_windows.png" width="72" alt=""><br><b>Notas</b></a><br><sub>Carpetas, formato e imágenes</sub></td>
-<td align="center" width="25%" valign="top"><a href="https://github.com/danieldiaz06/servidor"><b>🗄️<br>Servidor</b></a><br><sub>PostgreSQL con RLS, Edge Functions y conector MCP</sub></td>
-</tr>
-</table>
+## Windows, a mi gusto
 
-### 🎨 Personalización · Windows
+<a href="https://github.com/danieldiaz06/personalizacion"><img src="img/escritorio.svg" width="100%" alt="Mi escritorio: el Reloj dentro del fondo y el Dock, con su menú de apps abriéndose y buscando."></a>
 
-[**personalizacion**](https://github.com/danieldiaz06/personalizacion): apps nativas para dejar Windows a mi gusto.
-Pesan unos cientos de KB, no piden permisos de administrador y no llevan telemetría.
+El [**Dock**](https://github.com/danieldiaz06/personalizacion/tree/main/Dock) sustituye a la barra de tareas y al menú Inicio. El [**Reloj**](https://github.com/danieldiaz06/personalizacion/tree/main/Reloj) pone la hora dentro del fondo de pantalla. Son apps nativas en C# que pesan unos cientos de KB, no piden permisos de administrador y no llevan telemetría.
+
+## Y para el resto del día
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Dock/assets/icono.png" width="72" alt=""><br><b>Dock</b></a><br><sub>Sustituye a la barra de tareas y al menú Inicio, al estilo de macOS</sub></td>
-<td align="center" width="50%" valign="top"><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="https://raw.githubusercontent.com/danieldiaz06/personalizacion/main/Reloj/assets/icono.png" width="72" alt=""><br><b>Reloj</b></a><br><sub>La hora dentro del fondo de pantalla</sub></td>
+<td width="110" align="center"><a href="https://github.com/danieldiaz06/gymnotes"><img src="img/dock-gymnotes.svg" width="84" alt=""></a></td>
+<td><a href="https://github.com/danieldiaz06/gymnotes"><b>GymNotes</b></a><br>Registro de gimnasio que guía cada entreno en una sola pantalla: series rellenas con la última sesión, récords, descanso automático y gráficas.<br><a href="https://gymnotes-xi.vercel.app">Abrir la app</a></td>
+</tr>
+<tr>
+<td width="110" align="center"><a href="https://github.com/danieldiaz06/listpack"><img src="img/dock-listpack.svg" width="84" alt=""></a></td>
+<td><a href="https://github.com/danieldiaz06/listpack"><b>ListPack</b></a><br>Listas de material de montaña por peso. Se instala como app, funciona sin conexión y no lleva rastreadores.<br><a href="https://listpack.vercel.app">Abrir la app</a></td>
+</tr>
+<tr>
+<td width="110" align="center"><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="84" alt=""></a></td>
+<td><a href="https://github.com/danieldiaz06/modo-termico"><b>Modo térmico</b></a><br>Cambia el modo de los ventiladores de mi portátil con Ctrl+Alt+Q desde cualquier teclado. Pocos KB de C# que hablan con el equipo por WMI.</td>
 </tr>
 </table>
 
-### 🌡️ Utilidad · Windows
+## Cómo trabajo con IA
 
-[**Modo térmico**](https://github.com/danieldiaz06/modo-termico): cambia el modo de los ventiladores de mi Lenovo LOQ
-con Ctrl+Alt+Q desde cualquier teclado, porque Fn+Q solo funciona en el del portátil. Un ejecutable en C# de pocos KB
-que habla con el equipo por WMI y muestra un icono con el modo nuevo.
-
-### ⛰️ Web · Montaña
-
-[**ListPack**](https://github.com/danieldiaz06/listpack): listas de material de montaña por peso. Es una web app
-instalable (PWA) que funciona sin conexión, sincroniza con Supabase y no lleva rastreadores.
-Disponible en [listpack.vercel.app](https://listpack.vercel.app).
-
-### 🏋️ Web · Gimnasio
-
-[**GymNotes**](https://github.com/danieldiaz06/gymnotes): registro de gimnasio minimalista. Creas tus rutinas
-y ejercicios, y cada entreno se guía en una sola pantalla: series rellenas con la última sesión, récords,
-descanso automático y gráficas de progreso. PWA que funciona sin conexión y sincroniza con mi servidor.
-Disponible en [gymnotes-xi.vercel.app](https://gymnotes-xi.vercel.app).
-
----
-
-### 🤖 Cómo trabajo con IA
-
-- **Construyo con Claude Code**: yo decido qué hacer y cómo debe comportarse, lo pruebo en mis
-  equipos y reviso lo que se escribe.
-- **Conecto mis apps a la IA** con MCP: puedo crear eventos, recordatorios o notas pidiéndoselo a un asistente.
-- **Automatizo**: compilación y publicación con GitHub Actions, scripts de PowerShell y Bash para tareas repetitivas.
+- **Construyo con Claude Code**: yo decido qué hacer y cómo debe comportarse, lo pruebo en mis equipos y reviso lo que se escribe.
+- **Conecto mis apps a la IA** con MCP, para crear eventos, recordatorios o notas pidiéndoselo a un asistente.
+- **Automatizo** la compilación y la publicación con GitHub Actions, y las tareas repetitivas con PowerShell y Bash.
 - **Segundo cerebro** en Obsidian para el ciclo de ASIR, organizado y enlazado con ayuda de la IA.
 
-### 🛠️ Lo que uso
-
-**Sistemas y redes**&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Desarrollo**&nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**IA**&nbsp;
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-
----
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="img/herramientas-movil.svg">
+  <img src="img/herramientas.svg" width="100%" alt="Lo que uso. Sistemas: Linux, Windows, Docker, PowerShell, Bash y Git. Desarrollo: Flutter, C#, TypeScript, PostgreSQL, Supabase y GitHub Actions. IA: Claude Code y MCP.">
+</picture>
+</p>
 
 <details>
-<summary><b>🇬🇧 In English</b></summary>
+<summary><b>In English</b></summary>
 <br>
 
 I'm Dani, an IT systems technician (SMR) in my second year of **Network Systems Administration
