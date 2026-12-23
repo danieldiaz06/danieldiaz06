@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><a href="https://github.com/danieldiaz06/calendario"><img src="img/dock-calendario.svg" width="11%" alt="Calendario"></a><a href="https://github.com/danieldiaz06/recordatorios"><img src="img/dock-recordatorios.svg" width="11%" alt="Recordatorios"></a><a href="https://github.com/danieldiaz06/notas"><img src="img/dock-notas.svg" width="11%" alt="Notas"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="img/dock-dock.svg" width="11%" alt="Dock"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="img/dock-reloj.svg" width="11%" alt="Reloj"></a><a href="https://listpack.vercel.app"><img src="img/dock-listpack.svg" width="11%" alt="ListPack"></a><a href="https://gymnotes-xi.vercel.app"><img src="img/dock-gymnotes.svg" width="11%" alt="GymNotes"></a><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="11%" alt="Modo térmico"></a></p>
+<p align="center"><a href="https://github.com/danieldiaz06/calendario"><img src="img/dock-calendario.svg" width="9.8%" alt="Calendario"></a><a href="https://github.com/danieldiaz06/recordatorios"><img src="img/dock-recordatorios.svg" width="9.8%" alt="Recordatorios"></a><a href="https://github.com/danieldiaz06/notas"><img src="img/dock-notas.svg" width="9.8%" alt="Notas"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Dock"><img src="img/dock-dock.svg" width="9.8%" alt="Dock"></a><a href="https://github.com/danieldiaz06/personalizacion/tree/main/Reloj"><img src="img/dock-reloj.svg" width="9.8%" alt="Reloj"></a><a href="https://listpack.vercel.app"><img src="img/dock-listpack.svg" width="9.8%" alt="ListPack"></a><a href="https://gymnotes-xi.vercel.app"><img src="img/dock-gymnotes.svg" width="9.8%" alt="GymNotes"></a><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="9.8%" alt="Modo térmico"></a><a href="https://github.com/danieldiaz06/monitor"><img src="img/dock-monitor.svg" width="9.8%" alt="Monitor"></a><a href="https://github.com/danieldiaz06/juegos"><img src="img/dock-juegos.svg" width="9.8%" alt="Juegos"></a></p>
 
 ¡Buenas! Soy Dani, **técnico en SMR** y estudiante de **2º de ASIR** (Administración de Sistemas Informáticos en Red) en Madrid. Los iconos de arriba son apps que he hecho para mí y que uso a diario: pulsa cualquiera para verla.
 
@@ -46,6 +46,14 @@ El [**Dock**](https://github.com/danieldiaz06/personalizacion/tree/main/Dock) su
 <td width="110" align="center"><a href="https://github.com/danieldiaz06/modo-termico"><img src="img/dock-modotermico.svg" width="84" alt=""></a></td>
 <td><a href="https://github.com/danieldiaz06/modo-termico"><b>Modo térmico</b></a><br>Cambia el modo de los ventiladores de mi portátil con Ctrl+Alt+Q desde cualquier teclado. Pocos KB de C# que hablan con el equipo por WMI.</td>
 </tr>
+<tr>
+<td width="110" align="center"><a href="https://github.com/danieldiaz06/juegos"><img src="img/dock-juegos.svg" width="84" alt=""></a></td>
+<td><a href="https://github.com/danieldiaz06/juegos"><b>Juegos</b></a><br>Todos los juegos del PC en una biblioteca, con un modo consola a pantalla completa para mando, teclado o ratón. App nativa en C#.</td>
+</tr>
+<tr>
+<td width="110" align="center"><a href="https://github.com/danieldiaz06/monitor"><img src="img/dock-monitor.svg" width="84" alt=""></a></td>
+<td><a href="https://github.com/danieldiaz06/monitor"><b>Monitor</b></a><br>Los FPS y el uso y la temperatura del equipo en una esquina de la pantalla, encima del juego. Hecho en Rust; se elige qué datos salen.</td>
+</tr>
 </table>
 
 ## Cómo trabajo con IA
@@ -77,6 +85,8 @@ helps me understand what's underneath.
 - **Personalización**: native, lightweight Windows apps (a macOS-style Dock and a wallpaper clock)
   with no admin rights and no telemetry.
 - **Modo térmico**: a tiny C# utility that switches my Lenovo LOQ's thermal mode with a shortcut from any keyboard, through WMI.
+- **Juegos**: a native C# library for every game on the PC, with a full-screen console mode for controller, keyboard or mouse.
+- **Monitor**: an on-screen overlay for Windows, written in Rust, with FPS and the usage and temperature of the GPU, CPU, memory and disk.
 - **ListPack**: an installable, offline-first web app (PWA) for mountain gear lists by weight, live at [listpack.vercel.app](https://listpack.vercel.app).
 - **GymNotes**: a minimalist, offline-first gym log (PWA) with guided workouts, personal records and progress charts, synced through the same backend, live at [gymnotes-xi.vercel.app](https://gymnotes-xi.vercel.app).
 

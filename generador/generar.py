@@ -113,7 +113,7 @@ def cabecera(nombre, w, h, px, y, rol, movil=False):
 
 def dock():
     apps = [("calendario", "Calendario"), ("recordatorios", "Recordatorios"), ("notas", "Notas"), ("dock", "Dock"), ("reloj", "Reloj"),
-            ("listpack", "ListPack"), ("gymnotes", "GymNotes"), ("modotermico", "Modo térmico")]
+            ("listpack", "ListPack"), ("gymnotes", "GymNotes"), ("modotermico", "Modo térmico"), ("monitor", "Monitor"), ("juegos", "Juegos")]
     for i, (id_, nombre) in enumerate(apps):
         # estos dos llenan todo su lienzo: un poco más pequeños para igualarlos a los demás
         lado, radio = (67, 15) if id_ in ("listpack", "gymnotes") else (72, 0)
