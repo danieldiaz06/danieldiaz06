@@ -228,7 +228,7 @@ def escritorio():
 
 def herramientas(nombre, columnas, w):
     grupos = [("Sistemas", [("linux", "Linux"), ("windows", "Windows"), ("docker", "Docker"), ("powershell", "PowerShell"), ("gnubash", "Bash"), ("git", "Git")]),
-              ("Desarrollo", [("flutter", "Flutter"), ("csharp", "C#"), ("typescript", "TypeScript"), ("postgresql", "PostgreSQL"), ("supabase", "Supabase"), ("githubactions", "GitHub Actions")]),
+              ("Desarrollo", [("flutter", "Flutter"), ("csharp", "C#"), ("rust", "Rust"), ("kotlin", "Kotlin"), ("typescript", "TypeScript"), ("postgresql", "PostgreSQL"), ("supabase", "Supabase"), ("githubactions", "GitHub Actions")]),
               ("IA", [("anthropic", "Claude Code"), ("modelcontextprotocol", "MCP")])]
     cuerpo, y, m = "", 34, 40
     cw = (w - 2 * m) / columnas
